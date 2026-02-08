@@ -291,7 +291,7 @@ struct timer_list *t
 static inline void check_events(struct vfs_event **events_tosend)
 {
     if (!events_number) {
-#if LINUX_VERSION_CODE >= KERNEL_VERSION(6,15,0)
+#if LINUX_VERSION_CODE >= KERNEL_VERSION(6, 15, 0)
         timer_delete(&event_timeout_notify);
         mpr_log("check_events, timer_delete\n");
 #else

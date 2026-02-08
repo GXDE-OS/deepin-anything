@@ -4,9 +4,16 @@ Priority: optional
 Maintainer: Deepin Package Builder <packages@deepin.com>
 Build-Depends:
  cmake,
- debhelper (>= 9), dh-dkms, qtbase5-dev,
- pkg-config, libudisks2-qt5-dev, libmount-dev,
- libglib2.0-dev, libpcre2-dev, libnl-genl-3-dev, libpolkit-qt5-1-dev
+ debhelper (>= 11),
+ pkg-config,
+ dh-dkms | dkms,
+ qtbase5-dev,
+ libudisks2-qt5-dev,
+ libpolkit-qt5-1-dev,
+ libmount-dev,
+ libglib2.0-dev,
+ libpcre2-dev,
+ libnl-genl-3-dev,
 Standards-Version: 3.9.8
 Homepage: http://github.com/linuxdeepin/deepin-anything
 
@@ -31,7 +38,7 @@ Description: anything module
 
 Package: deepin-anything-server
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}, deepin-anything-dkms,libpcre3
+Depends: ${shlibs:Depends}, ${misc:Depends}, deepin-anything-dkms
 Description: anything server application and lib
  anything server package
 
