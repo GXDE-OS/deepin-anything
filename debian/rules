@@ -19,7 +19,7 @@ $(eval $(call detect_qt_version))
 # QT_DIR="/usr/lib/$(DEB_HOST_MULTIARCH)/cmake/Qt5"
 
 %:
-	dh $@ --parallel --with dkms,systemd
+	dh $@ --parallel --with systemd
 
 override_dh_auto_configure:
 	dh_auto_configure -Scmake -- \
